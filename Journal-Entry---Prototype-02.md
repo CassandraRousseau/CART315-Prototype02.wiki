@@ -9,6 +9,6 @@ Playtesting questions:
 1- Is the platform game challenging enough?
 2- Is there enough space between the platforms? 
 3- Is the character able to stay on the moving platforms?
-4- Is the path too long to achieve?
+4- Is the path too long to complete?
 5- Does the restart function work properly?
 6-Is there something else that I should improve in this prototype?
