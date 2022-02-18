@@ -1,4 +1,4 @@
-For the second prototype, I wanted to develop a 3D platform game in order to practice coding in C#. My goal in this prototype is to develop a simple platform game that could be hard to achieve. 
+For the second prototype, I wanted to practice C# coding. My goal in this prototype is to develop a 3D platform game wheretheplayerhasdifficulty to achieve. 
 
 Through many research and tutorials, I was able to develop the platform game and improve my coding skills. I was able to fix a good camera angle and to make a proper jumping function, which were commands that were imperfect in my previous prototype. 
 
